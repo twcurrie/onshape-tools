@@ -1,0 +1,9 @@
+[project]
+name = "onshape-tools"
+version = "0.1.0"
+description = "Build editable Onshape Part Studios from Python with as few API calls as possible"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["onshape_tools"]

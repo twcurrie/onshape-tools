@@ -1,0 +1,5 @@
+.env
+.onshape_calls.log
+__pycache__/
+*.egg-info/
+.venv/
